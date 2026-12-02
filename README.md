@@ -1,6 +1,6 @@
 # iamdtms-opml (xml export)
 
-## future & AI
+## future
 [Preview](https://www.inoreader.com/stream/user/1005110964/tag/future/view/html?cs=m)
 ```
 ScienceDaily
@@ -33,18 +33,6 @@ raketa
 tech2
 Techkalauz
 Telex
-...
-```
-
-## Linux
-[Preview](https://www.inoreader.com/stream/user/1005110964/tag/Linux/view/html?cs=m)
-```
-9to5Linux
-Linuxiac
-Linuxmint Blog
-Mastodon
-OMG Ubuntu
-Phoronix
 ...
 ```
 
