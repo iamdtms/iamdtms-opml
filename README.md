@@ -36,6 +36,17 @@ Telex
 ...
 ```
 
+## OSS
+[Preview](https://www.inoreader.com/stream/user/1005110964/tag/OSS/view/html?cs=m)
+```
+Linuxiac
+Official Mastodon Blog
+The Linux Mint Blog
+OMG Ubuntu
+Phoronix
+...
+```
+
 ## tech
 [Preview](https://www.inoreader.com/stream/user/1005110964/tag/tech/view/html?cs=m)
 ```
@@ -47,8 +58,6 @@ Google Blog
 Neowin
 NERDS.xyz
 Nvidia Blog
-OMG Ubuntu
-Phoronix
 Seurity Week
 The Hacker News
 Tom's Hardware
