@@ -17,17 +17,12 @@ Singularity HUB
 [Preview](https://www.inoreader.com/stream/user/1005110964/tag/newshu/view/html?cs=m)
 ```
 24.hu | parlament
-444
 Forbes
 HVG
-HUP
 HWSW
 IGN Hungary
 iPon
-Mobilarena
 Portfolio
-Prohardver
-Provehu
 Qubit
 raketa
 tech2
